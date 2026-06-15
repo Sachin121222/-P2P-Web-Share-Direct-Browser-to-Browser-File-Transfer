@@ -1,0 +1,25 @@
+{
+  "name": "p2p-webshare-server",
+  "version": "1.0.0",
+  "description": "Signaling server for P2P Web Share - WebRTC file transfer",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "webrtc",
+    "signaling",
+    "p2p",
+    "file-transfer"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3",
+    "uuid": "^14.0.0"
+  }
+}
